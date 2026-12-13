@@ -1,0 +1,12 @@
+# Datos (no versionar)
+data/raw/*
+!data/raw/.gitkeep
+!data/raw/README.md
+# Python / Jupyter
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+# Sistema
+.DS_Store
+Thumbs.db
